@@ -1,0 +1,17 @@
+Dataset: Blood Cell Images Dataset
+
+Classes:
+- Eosinophil
+- Lymphocyte
+- Monocyte
+- Neutrophil
+
+
+Purpose:
+Used to train a CNN model for blood cell classification.
+
+Tools Used:
+- Python
+- TensorFlow/Keras
+- OpenCV
+- NumPy
